@@ -1,4 +1,4 @@
-# 🚀 PayFlow-PK: Open-Source Fintech Payment Infrastructure for Pakistani Developers
+# 🚀 Payrail-PK: Open-Source Fintech Payment Infrastructure for Pakistani Developers
 
 An open-source developer-first payment orchestration and simulation gateway tailored specifically for software developers, freelancers, and SaaS creators in Pakistan.
 
